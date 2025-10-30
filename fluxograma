@@ -1,0 +1,58 @@
+# Fluxo Completo da Aplicação TPF-AI
+
+## 1. Fluxo de Acesso (Login, Cadastro e Recuperação)
+
+### 1.1. Início: Tela de Login
+- Acesso ao sistema.
+- Opções disponíveis:
+    - Entrar (E-mail e Senha) -> **Sucesso** -> 3. Acesso ao Chat.
+    - Entrar (E-mail e Senha) -> **Erro** -> Mensagem: "E-mail ou senha inválidos".
+    - "Esqueceu a senha?" -> Inicia o Fluxo de Recuperação (1.3).
+    - "Não possui cadastro? Faça uma conta aqui" -> Inicia o Fluxo de Cadastro (1.2).
+
+### 1.2. Fluxo de Cadastro
+- **Tela de Cadastro**
+    - Campos: Nome, E-mail, Senha e Confirmação de Senha.
+    - Ação: Clicar em "Cadastrar".
+    - Resultado: Mensagem de Sucesso ("Seu cadastro foi concluído...") e Retorno à Tela de Login.
+
+### 1.3. Fluxo de Recuperação de Senha
+- **Verificação de E-mail**
+    - Informar E-mail -> Clicar em "Enviar".
+    - Resultado: Envio do Código de Verificação (se E-mail válido).
+- **Redefinição**
+    - Inserir Código de Verificação.
+    - Inserir Nova Senha.
+    - Resultado: Senha Atualizada -> Retorno à Tela de Login.
+
+## 2. Fluxo Principal do Chat (Após Login)
+
+### 2.1. Interface (Tela Inicial)
+- **Estrutura de Tela:**
+    - Área Central: Mensagens e Input.
+    - Sidebar (Chat Bar): Histórico e Perfil.
+- **Mensagem Inicial do Sistema:** "Olá! Como posso te ajudar hoje?".
+
+### 2.2. Interações na Área Central (Novas Funções incluídas)
+- **Envio de Mensagens**
+    - Digitar mensagem no input.
+    - Clicar no ícone de avião de papel para enviar.
+- **Envio de Arquivos/Templates (Nova Função)**
+    - Clicar no botão **"+"** (ao lado do input).
+    - Opções:
+        - Upload de Arquivo (DOC, PDF, XLSX, TXT, etc.).
+        - Usar Template (templates disponíveis na plataforma).
+
+### 2.3. Interações na Sidebar (Gerenciamento)
+- **Criação de Novo Chat**
+    - Ação: Clicar no botão **"+Novo Chat"** (topo da Sidebar).
+- **Gerenciamento do Histórico**
+    - Ação: Passar mouse sobre o chat (3 pontinhos).
+    - Opções:
+        - Renomear chat.
+        - Excluir chat.
+- **Perfil do Usuário**
+    - Visualização: Nome e E-mail do usuário.
+    - **Logout (Sair)**
+        - Ação: Clicar na opção "Sair".
+        - Resultado: Retorna à Tela de Login.

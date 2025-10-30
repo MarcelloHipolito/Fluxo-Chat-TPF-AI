@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Markmap</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+.markmap-dark {
+  background: #27272a;
+  color: white;
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.js"></script><script src="https://cdn.jsdelivr.net/npm/markmap-toolbar@0.18.12/dist/index.js"></script><script>(r => {
+              setTimeout(r);
+            })(function renderToolbar() {
+  const {
+    markmap,
+    mm
+  } = window;
+  const {
+    el
+  } = markmap.Toolbar.create(mm);
+  el.setAttribute('style', 'position:absolute;bottom:20px;right:20px');
+  document.body.append(el);
+})</script><script>((getMarkmap, getOptions, root2, jsonOptions) => {
+              const markmap = getMarkmap();
+              window.mm = markmap.Markmap.create(
+                "svg#mindmap",
+                (getOptions || markmap.deriveOptions)(jsonOptions),
+                root2
+              );
+              if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                document.documentElement.classList.add("markmap-dark");
+              }
+            })(() => window.markmap,null,{"content":"Fluxo Completo da Aplica&#xe7;&#xe3;o TPF-AI","children":[{"content":"1. Fluxo de Acesso (Login, Cadastro e Recupera&#xe7;&#xe3;o)","children":[{"content":"1.1. In&#xed;cio: Tela de Login","children":[{"content":"Acesso ao sistema.","children":[],"payload":{"tag":"li","lines":"5,6"}},{"content":"Op&#xe7;&#xf5;es dispon&#xed;veis:","children":[{"content":"Entrar (E-mail e Senha) -&gt; <strong>Sucesso</strong> -&gt; 3. Acesso ao Chat.","children":[],"payload":{"tag":"li","lines":"7,8"}},{"content":"Entrar (E-mail e Senha) -&gt; <strong>Erro</strong> -&gt; Mensagem: &quot;E-mail ou senha inv&#xe1;lidos&quot;.","children":[],"payload":{"tag":"li","lines":"8,9"}},{"content":"&quot;Esqueceu a senha?&quot; -&gt; Inicia o Fluxo de Recupera&#xe7;&#xe3;o (1.3).","children":[],"payload":{"tag":"li","lines":"9,10"}},{"content":"&quot;N&#xe3;o possui cadastro? Fa&#xe7;a uma conta aqui&quot; -&gt; Inicia o Fluxo de Cadastro (1.2).","children":[],"payload":{"tag":"li","lines":"10,12"}}],"payload":{"tag":"li","lines":"6,12"}}],"payload":{"tag":"h3","lines":"4,5"}},{"content":"1.2. Fluxo de Cadastro","children":[{"content":"<strong>Tela de Cadastro</strong>","children":[{"content":"Campos: Nome, E-mail, Senha e Confirma&#xe7;&#xe3;o de Senha.","children":[],"payload":{"tag":"li","lines":"14,15"}},{"content":"A&#xe7;&#xe3;o: Clicar em &quot;Cadastrar&quot;.","children":[],"payload":{"tag":"li","lines":"15,16"}},{"content":"Resultado: Mensagem de Sucesso (&quot;Seu cadastro foi conclu&#xed;do...&quot;) e Retorno &#xe0; Tela de Login.","children":[],"payload":{"tag":"li","lines":"16,18"}}],"payload":{"tag":"li","lines":"13,18"}}],"payload":{"tag":"h3","lines":"12,13"}},{"content":"1.3. Fluxo de Recupera&#xe7;&#xe3;o de Senha","children":[{"content":"<strong>Verifica&#xe7;&#xe3;o de E-mail</strong>","children":[{"content":"Informar E-mail -&gt; Clicar em &quot;Enviar&quot;.","children":[],"payload":{"tag":"li","lines":"20,21"}},{"content":"Resultado: Envio do C&#xf3;digo de Verifica&#xe7;&#xe3;o (se E-mail v&#xe1;lido).","children":[],"payload":{"tag":"li","lines":"21,22"}}],"payload":{"tag":"li","lines":"19,22"}},{"content":"<strong>Redefini&#xe7;&#xe3;o</strong>","children":[{"content":"Inserir C&#xf3;digo de Verifica&#xe7;&#xe3;o.","children":[],"payload":{"tag":"li","lines":"23,24"}},{"content":"Inserir Nova Senha.","children":[],"payload":{"tag":"li","lines":"24,25"}},{"content":"Resultado: Senha Atualizada -&gt; Retorno &#xe0; Tela de Login.","children":[],"payload":{"tag":"li","lines":"25,27"}}],"payload":{"tag":"li","lines":"22,27"}}],"payload":{"tag":"h3","lines":"18,19"}}],"payload":{"tag":"h2","lines":"2,3"}},{"content":"2. Fluxo Principal do Chat (Ap&#xf3;s Login)","children":[{"content":"2.1. Interface (Tela Inicial)","children":[{"content":"<strong>Estrutura de Tela:</strong>","children":[{"content":"&#xc1;rea Central: Mensagens e Input.","children":[],"payload":{"tag":"li","lines":"31,32"}},{"content":"Sidebar (Chat Bar): Hist&#xf3;rico e Perfil.","children":[],"payload":{"tag":"li","lines":"32,33"}}],"payload":{"tag":"li","lines":"30,33"}},{"content":"<strong>Mensagem Inicial do Sistema:</strong> &quot;Ol&#xe1;! Como posso te ajudar hoje?&quot;.","children":[],"payload":{"tag":"li","lines":"33,35"}}],"payload":{"tag":"h3","lines":"29,30"}},{"content":"2.2. Intera&#xe7;&#xf5;es na &#xc1;rea Central (Novas Fun&#xe7;&#xf5;es inclu&#xed;das)","children":[{"content":"<strong>Envio de Mensagens</strong>","children":[{"content":"Digitar mensagem no input.","children":[],"payload":{"tag":"li","lines":"37,38"}},{"content":"Clicar no &#xed;cone de avi&#xe3;o de papel para enviar.","children":[],"payload":{"tag":"li","lines":"38,39"}}],"payload":{"tag":"li","lines":"36,39"}},{"content":"<strong>Envio de Arquivos/Templates (Nova Fun&#xe7;&#xe3;o)</strong>","children":[{"content":"Clicar no bot&#xe3;o <strong>&quot;+&quot;</strong> (ao lado do input).","children":[],"payload":{"tag":"li","lines":"40,41"}},{"content":"Op&#xe7;&#xf5;es:","children":[{"content":"Upload de Arquivo (DOC, PDF, XLSX, TXT, etc.).","children":[],"payload":{"tag":"li","lines":"42,43"}},{"content":"Usar Template (templates dispon&#xed;veis na plataforma).","children":[],"payload":{"tag":"li","lines":"43,45"}}],"payload":{"tag":"li","lines":"41,45"}}],"payload":{"tag":"li","lines":"39,45"}}],"payload":{"tag":"h3","lines":"35,36"}},{"content":"2.3. Intera&#xe7;&#xf5;es na Sidebar (Gerenciamento)","children":[{"content":"<strong>Cria&#xe7;&#xe3;o de Novo Chat</strong>","children":[{"content":"A&#xe7;&#xe3;o: Clicar no bot&#xe3;o <strong>&quot;+Novo Chat&quot;</strong> (topo da Sidebar).","children":[],"payload":{"tag":"li","lines":"47,48"}}],"payload":{"tag":"li","lines":"46,48"}},{"content":"<strong>Gerenciamento do Hist&#xf3;rico</strong>","children":[{"content":"A&#xe7;&#xe3;o: Passar mouse sobre o chat (3 pontinhos).","children":[],"payload":{"tag":"li","lines":"49,50"}},{"content":"Op&#xe7;&#xf5;es:","children":[{"content":"Renomear chat.","children":[],"payload":{"tag":"li","lines":"51,52"}},{"content":"Excluir chat.","children":[],"payload":{"tag":"li","lines":"52,53"}}],"payload":{"tag":"li","lines":"50,53"}}],"payload":{"tag":"li","lines":"48,53"}},{"content":"<strong>Perfil do Usu&#xe1;rio</strong>","children":[{"content":"Visualiza&#xe7;&#xe3;o: Nome e E-mail do usu&#xe1;rio.","children":[],"payload":{"tag":"li","lines":"54,55"}},{"content":"<strong>Logout (Sair)</strong>","children":[{"content":"A&#xe7;&#xe3;o: Clicar na op&#xe7;&#xe3;o &quot;Sair&quot;.","children":[],"payload":{"tag":"li","lines":"56,57"}},{"content":"Resultado: Retorna &#xe0; Tela de Login.","children":[],"payload":{"tag":"li","lines":"57,58"}}],"payload":{"tag":"li","lines":"55,58"}}],"payload":{"tag":"li","lines":"53,58"}}],"payload":{"tag":"h3","lines":"45,46"}}],"payload":{"tag":"h2","lines":"27,28"}}],"payload":{"tag":"h1","lines":"0,1"}},{})</script>
+</body>
+</html>
